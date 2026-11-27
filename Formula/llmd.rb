@@ -1,9 +1,9 @@
 class Llmd < Formula
   desc "ZML's high-performance, OpenAI-compatible LLM server"
   homepage "https://zml.ai"
-  url "https://mirror.zml.ai/llmd/llmd/llmd-macos-2026.11.3-arm64.tar.zst"
-  version "2026.11.3"
-  sha256 "f7d683da4fa0174fd12edfa21191240db4bc0327e5341f78c8a8272808ec94a9"
+  url "https://mirror.zml.ai/llmd/llmd/llmd-macos-2026.11.4-arm64.tar.zst"
+  version "2026.11.4"
+  sha256 "651a683c81b17eaa6e1aa36a8cd7d39856dac095880456496d128689e11f683e"
   version_scheme 1
 
   depends_on arch: :arm64
